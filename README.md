@@ -21,7 +21,7 @@ Available addons
 ----------------
 addon | version | maintainers | summary
 --- | --- | --- | ---
-[ssi_connector](ssi_connector/) | 14.0.5.26.1 |  | Connector
+[ssi_connector](ssi_connector/) | 14.0.5.26.2 |  | Connector
 
 [//]: # (end addons)
 

@@ -4,7 +4,7 @@
 
 {
     "name": "Connector",
-    "version": "14.0.5.26.1",
+    "version": "14.0.5.26.2",
     "website": "https://simetri-sinergi.id",
     "author": "OpenSynergy Indonesia, PT. Simetri Sinergi Indonesia",
     "license": "AGPL-3",
